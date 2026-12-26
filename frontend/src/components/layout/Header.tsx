@@ -1,7 +1,7 @@
 import { useLocation } from 'react-router-dom'
 import { Bell, Search, Cpu } from 'lucide-react'
 
-const META: Record<string, { title: string; description: string }> = {
+const META: Record<string, { title: string; description: string  }> = {
   '/':            { title: 'Dashboard',      description: 'Platform overview' },
   '/models':      { title: 'Model Registry', description: 'Manage and deploy ML models' },
   '/experiments': { title: 'Experiments',    description: 'Track runs and compare metrics' },
